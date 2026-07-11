@@ -1,7 +1,6 @@
 @import "tailwindcss";
-:root {
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-}
+@plugin "daisyui";
 
+.flex-1::-webkit-scrollbar {
+  display: none;
+}
